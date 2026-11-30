@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "site": "fragrances.taraga.net",
- "count": 138,
+ "count": 140,
  "products": [
   {
    "id": "chanel-bleu-de-chanel-parfum",
@@ -4379,9 +4379,9 @@
     "inspired_by": null
    },
    "collection": {
-    "status": "prospective",
+    "status": "owned",
     "signature": false,
-    "is_new": false,
+    "is_new": true,
     "randy_rating": null,
     "public_rating": 9,
     "overall_rating": null,
@@ -9262,6 +9262,139 @@
     "comment": ""
    },
    "reference_link": null,
+   "commerce": {
+    "sellable": false,
+    "variants": []
+   }
+  },
+  {
+   "id": "ralph-lauren-ralphs-club-parfum",
+   "slug": "ralph-lauren-ralphs-club-parfum",
+   "url": "/fragrances/ralph-lauren-ralphs-club-parfum/",
+   "brand": "Ralph Lauren",
+   "house": "Ralph Lauren",
+   "name": "Ralph's Club Parfum",
+   "concentration": "Parfum",
+   "images": {
+    "bottle": "/assets/bottles/ralph-lauren-ralphs-club-parfum.webp",
+    "card": null
+   },
+   "attributes": {
+    "type": "designer",
+    "grade": "Beta",
+    "year": 2022,
+    "perfumer": "Dominique Ropion and Claire Liégent",
+    "notes": {
+     "top": [
+      "lavender",
+      "apple",
+      "grapefruit"
+     ],
+     "heart": [
+      "clary sage",
+      "geranium",
+      "orange blossom"
+     ],
+     "base": [
+      "Virginia cedar",
+      "vetiver",
+      "patchouli",
+      "cashmeran"
+     ]
+    },
+    "families": [
+     "Woody",
+     "Aromatic",
+     "Floral"
+    ],
+    "seasons": [
+     "fall",
+     "winter"
+    ],
+    "similar_to": [
+     "Yves Saint Laurent Y Eau de Parfum",
+     "Yves Saint Laurent Y Le Parfum",
+     "Ralph Lauren Ralph's Club Eau de Parfum"
+    ],
+    "inspired_by": null
+   },
+   "collection": {
+    "status": "owned",
+    "signature": false,
+    "is_new": true,
+    "randy_rating": null,
+    "public_rating": 8,
+    "overall_rating": null,
+    "max_rating": 25,
+    "normalized_rating": null,
+    "comment": ""
+   },
+   "reference_link": "https://www.fragrantica.com/perfume/Ralph-Lauren/Ralph-s-Club-Parfum-75684.html",
+   "commerce": {
+    "sellable": false,
+    "variants": []
+   }
+  },
+  {
+   "id": "maison-francis-kurkdjian-amyris-homme-edt",
+   "slug": "maison-francis-kurkdjian-amyris-homme-edt",
+   "url": "/fragrances/maison-francis-kurkdjian-amyris-homme-edt/",
+   "brand": "Maison Francis Kurkdjian",
+   "house": "Maison Francis Kurkdjian",
+   "name": "Amyris Homme Eau de Toilette",
+   "concentration": "Eau de Toilette",
+   "images": {
+    "bottle": "/assets/bottles/maison-francis-kurkdjian-amyris-homme-edt.webp",
+    "card": null
+   },
+   "attributes": {
+    "type": "niche",
+    "grade": "Alpha",
+    "year": 2012,
+    "perfumer": "Francis Kurkdjian",
+    "notes": {
+     "top": [
+      "Sicilian mandarin",
+      "rosemary",
+      "saffron"
+     ],
+     "heart": [
+      "amyris",
+      "iris"
+     ],
+     "base": [
+      "Virginia cedar",
+      "tonka bean"
+     ]
+    },
+    "families": [
+     "Woody",
+     "Sweet",
+     "Floral"
+    ],
+    "seasons": [
+     "spring",
+     "summer"
+    ],
+    "similar_to": [
+     "Chanel Allure Homme Eau de Toilette",
+     "Yves Saint Laurent L'Homme",
+     "Maison Francis Kurkdjian Amyris Homme Extrait de Parfum"
+    ],
+    "inspired_by": null
+   },
+   "collection": {
+    "status": "owned",
+    "signature": false,
+    "is_new": true,
+    "randy_rating": null,
+    "public_rating": 8,
+    "overall_rating": null,
+    "max_rating": 28,
+    "normalized_rating": null,
+    "comment": ""
+   },
+   "reference_link": "https://www.fragrantica.com/perfume/Maison-Francis-Kurkdjian/Amyris-Homme-15566.html",
    "commerce": {
     "sellable": false,
     "variants": []
