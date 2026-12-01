@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "site": "fragrances.taraga.net",
- "count": 140,
+ "count": 141,
  "products": [
   {
    "id": "chanel-bleu-de-chanel-parfum",
@@ -8583,15 +8583,15 @@
     "inspired_by": "Creed Aventus"
    },
    "collection": {
-    "status": "prospective",
+    "status": "owned",
     "signature": false,
-    "is_new": false,
+    "is_new": true,
     "randy_rating": null,
     "public_rating": 9,
     "overall_rating": null,
     "max_rating": 21,
     "normalized_rating": null,
-    "comment": ""
+    "comment": "Purchased Dec 1, 2026; Cologne of the Day Dec 1."
    },
    "reference_link": "https://www.fragrantica.com/perfume/Armaf/Club-De-Nuit-Intense-Man-Extrait-102813.html",
    "commerce": {
@@ -9395,6 +9395,76 @@
     "comment": ""
    },
    "reference_link": "https://www.fragrantica.com/perfume/Maison-Francis-Kurkdjian/Amyris-Homme-15566.html",
+   "commerce": {
+    "sellable": false,
+    "variants": []
+   }
+  },
+  {
+   "id": "le-sablier-pharaon",
+   "slug": "le-sablier-pharaon",
+   "url": "/fragrances/le-sablier-pharaon/",
+   "brand": "Le Sablier",
+   "house": "Le Sablier",
+   "name": "Pharaon Extrait de Parfum",
+   "concentration": "Extrait de Parfum",
+   "images": {
+    "bottle": "/assets/bottles/le-sablier-pharaon.webp",
+    "card": null
+   },
+   "attributes": {
+    "type": "niche",
+    "grade": "Alpha",
+    "year": 2026,
+    "perfumer": null,
+    "notes": {
+     "top": [
+      "lime",
+      "bergamot",
+      "pink pepper",
+      "lavender"
+     ],
+     "heart": [
+      "dark cherry",
+      "rose",
+      "saffron",
+      "hazelnut"
+     ],
+     "base": [
+      "vanilla",
+      "amber",
+      "tonka bean",
+      "smoked wood"
+     ]
+    },
+    "families": [
+     "Sweet",
+     "Citrus",
+     "Spicy"
+    ],
+    "seasons": [
+     "fall",
+     "winter"
+    ],
+    "similar_to": [
+     "Tom Ford Lost Cherry",
+     "Tom Ford Cherry Smoke",
+     "Jean Paul Gaultier Le Male Le Parfum"
+    ],
+    "inspired_by": null
+   },
+   "collection": {
+    "status": "prospective",
+    "signature": false,
+    "is_new": false,
+    "randy_rating": null,
+    "public_rating": 8,
+    "overall_rating": null,
+    "max_rating": 28,
+    "normalized_rating": null,
+    "comment": "Spotted on lesablier.com Nov 30, 2026; Preferred over sibling Zeus."
+   },
+   "reference_link": "https://www.fragrantica.com/perfume/Le-Sablier/Pharaon-136380.html",
    "commerce": {
     "sellable": false,
     "variants": []
