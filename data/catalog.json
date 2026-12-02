@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "site": "fragrances.taraga.net",
  "count": 141,
  "products": [
@@ -8167,9 +8167,9 @@
     "inspired_by": "Roja Parfums Lost in Paris"
    },
    "collection": {
-    "status": "prospective",
+    "status": "owned",
     "signature": false,
-    "is_new": false,
+    "is_new": true,
     "randy_rating": null,
     "public_rating": 7,
     "overall_rating": null,
