@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "site": "fragrances.taraga.net",
  "count": 141,
  "products": [
@@ -805,11 +805,11 @@
     "status": "prospective",
     "signature": false,
     "is_new": false,
-    "randy_rating": 9.5,
+    "randy_rating": 9.75,
     "public_rating": 9,
-    "overall_rating": 25.95,
+    "overall_rating": 26.325,
     "max_rating": 28,
-    "normalized_rating": 0.927,
+    "normalized_rating": 0.94,
     "comment": "Very nostalgic feeling, with notes that bring back kindergarten."
    },
    "reference_link": "https://www.fragrantica.com/perfume/Byredo/Bal-d-Afrique-Absolu-108421.html",
@@ -9387,11 +9387,11 @@
     "status": "owned",
     "signature": false,
     "is_new": true,
-    "randy_rating": 9,
+    "randy_rating": 8.5,
     "public_rating": 8,
-    "overall_rating": 23.9,
+    "overall_rating": 23.15,
     "max_rating": 28,
-    "normalized_rating": 0.854,
+    "normalized_rating": 0.827,
     "comment": ""
    },
    "reference_link": "https://www.fragrantica.com/perfume/Maison-Francis-Kurkdjian/Amyris-Homme-15566.html",
