@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "site": "fragrances.taraga.net",
- "count": 141,
+ "count": 142,
  "products": [
   {
    "id": "chanel-bleu-de-chanel-parfum",
@@ -9465,6 +9465,66 @@
     "comment": "Spotted on lesablier.com Nov 30, 2026; Preferred over sibling Zeus."
    },
    "reference_link": "https://www.fragrantica.com/perfume/Le-Sablier/Pharaon-136380.html",
+   "commerce": {
+    "sellable": false,
+    "variants": []
+   }
+  },
+  {
+   "id": "tru-fragrance-1956-black",
+   "slug": "tru-fragrance-1956-black",
+   "url": "/fragrances/tru-fragrance-1956-black/",
+   "brand": "Tru Fragrance & Beauty",
+   "house": "Tru Fragrance & Beauty",
+   "name": "1956 Black Eau de Cologne",
+   "concentration": "",
+   "images": {
+    "bottle": null,
+    "card": null
+   },
+   "attributes": {
+    "type": "dupe or inspired by",
+    "grade": "Gamma",
+    "year": null,
+    "perfumer": null,
+    "notes": {
+     "top": [
+      "mandarin",
+      "Thai basil"
+     ],
+     "heart": [],
+     "base": [
+      "cedarwood",
+      "vetiver"
+     ]
+    },
+    "families": [
+     "Woody",
+     "Citrus",
+     "Aromatic"
+    ],
+    "seasons": [
+     "spring",
+     "summer"
+    ],
+    "similar_to": [
+     "Giorgio Armani Code Eau de Toilette",
+     "Montblanc Legend and Acqua di Gio"
+    ],
+    "inspired_by": null
+   },
+   "collection": {
+    "status": "owned",
+    "signature": false,
+    "is_new": true,
+    "randy_rating": null,
+    "public_rating": null,
+    "overall_rating": null,
+    "max_rating": 21,
+    "normalized_rating": null,
+    "comment": "Front label reads: EAU DE COLOGNE • 1956 • 3.4 FL. OZ. / BLACK / FRESH SCENT OF MANDARIN AND THAI BASIL WITH WARM UNDERTONES OF CEDARWOOD AND VETIVER. OZ. 100 mL · Eau de Cologne / Distributed by Tru Fragrance & Beauty LLC / Willowbrook, IL 60527 / Made in USA with foreign components."
+   },
+   "reference_link": "https://www.parfumo.com/Perfumes/Tru_Fragrance/black",
    "commerce": {
     "sellable": false,
     "variants": []
