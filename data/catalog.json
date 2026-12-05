@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "site": "fragrances.taraga.net",
  "count": 142,
  "products": [
@@ -2038,11 +2038,11 @@
     "status": "owned",
     "signature": false,
     "is_new": false,
-    "randy_rating": 7,
+    "randy_rating": 7.75,
     "public_rating": 8,
-    "overall_rating": 15.7,
+    "overall_rating": 16.525,
     "max_rating": 21,
-    "normalized_rating": 0.748,
+    "normalized_rating": 0.787,
     "comment": ""
    },
    "reference_link": "https://www.fragrantica.com/perfume/French-Avenue/Aether-94702.html",
@@ -9517,7 +9517,7 @@
     "status": "owned",
     "signature": false,
     "is_new": true,
-    "randy_rating": null,
+    "randy_rating": 7.25,
     "public_rating": null,
     "overall_rating": null,
     "max_rating": 21,
