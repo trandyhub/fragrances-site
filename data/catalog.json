@@ -9604,8 +9604,8 @@
     "card": "/assets/cards/vresiana-opera-bass.webp"
    },
    "attributes": {
-    "type": "dupe or inspired by",
-    "grade": "Gamma",
+    "type": "niche",
+    "grade": "Alpha",
     "year": null,
     "perfumer": null,
     "notes": {
@@ -9645,7 +9645,7 @@
     "randy_rating": null,
     "public_rating": null,
     "overall_rating": null,
-    "max_rating": 21,
+    "max_rating": 28,
     "normalized_rating": null,
     "comment": ""
    },
@@ -9668,8 +9668,8 @@
     "card": "/assets/cards/vresiana-opera-harp.webp"
    },
    "attributes": {
-    "type": "dupe or inspired by",
-    "grade": "Gamma",
+    "type": "niche",
+    "grade": "Alpha",
     "year": null,
     "perfumer": null,
     "notes": {
@@ -9710,7 +9710,7 @@
     "randy_rating": null,
     "public_rating": null,
     "overall_rating": null,
-    "max_rating": 21,
+    "max_rating": 28,
     "normalized_rating": null,
     "comment": ""
    },
