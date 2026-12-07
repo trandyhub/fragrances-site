@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "site": "fragrances.taraga.net",
- "count": 142,
+ "count": 145,
  "products": [
   {
    "id": "chanel-bleu-de-chanel-parfum",
@@ -9525,6 +9525,196 @@
     "comment": "Front label reads: EAU DE COLOGNE • 1956 • 3.4 FL. OZ. / BLACK / FRESH SCENT OF MANDARIN AND THAI BASIL WITH WARM UNDERTONES OF CEDARWOOD AND VETIVER. OZ. 100 mL · Eau de Cologne / Distributed by Tru Fragrance & Beauty LLC / Willowbrook, IL 60527 / Made in USA with foreign components."
    },
    "reference_link": "https://www.parfumo.com/Perfumes/Tru_Fragrance/black",
+   "commerce": {
+    "sellable": false,
+    "variants": []
+   }
+  },
+  {
+   "id": "vresiana-castello",
+   "slug": "vresiana-castello",
+   "url": "/fragrances/vresiana-castello/",
+   "brand": "Vresiana",
+   "house": "Vresiana",
+   "name": "Castello Eau de Parfum",
+   "concentration": "Eau de Parfum",
+   "images": {
+    "bottle": "/assets/bottles/vresiana-castello.webp",
+    "card": "/assets/cards/vresiana-castello.webp"
+   },
+   "attributes": {
+    "type": "niche",
+    "grade": "Alpha",
+    "year": null,
+    "perfumer": null,
+    "notes": {
+     "top": [
+      "vanilla",
+      "lavender"
+     ],
+     "heart": [
+      "fresh spicy accord",
+      "cacao"
+     ],
+     "base": [
+      "sweet accord"
+     ]
+    },
+    "families": [
+     "Sweet",
+     "Aromatic"
+    ],
+    "seasons": [
+     "fall",
+     "winter"
+    ],
+    "similar_to": [
+     "Lattafa Khamrah Qahwa",
+     "Parfums de Marly Althair"
+    ],
+    "inspired_by": null
+   },
+   "collection": {
+    "status": "owned",
+    "signature": false,
+    "is_new": true,
+    "randy_rating": 8.25,
+    "public_rating": null,
+    "overall_rating": null,
+    "max_rating": 28,
+    "normalized_rating": null,
+    "comment": ""
+   },
+   "reference_link": "https://vresianausa.com/products/castello",
+   "commerce": {
+    "sellable": false,
+    "variants": []
+   }
+  },
+  {
+   "id": "vresiana-opera-bass",
+   "slug": "vresiana-opera-bass",
+   "url": "/fragrances/vresiana-opera-bass/",
+   "brand": "Vresiana",
+   "house": "Vresiana",
+   "name": "Opera Bass Eau de Parfum",
+   "concentration": "Eau de Parfum",
+   "images": {
+    "bottle": "/assets/bottles/vresiana-opera-bass.webp",
+    "card": "/assets/cards/vresiana-opera-bass.webp"
+   },
+   "attributes": {
+    "type": "dupe or inspired by",
+    "grade": "Gamma",
+    "year": null,
+    "perfumer": null,
+    "notes": {
+     "top": [
+      "warm spicy accord",
+      "lavender"
+     ],
+     "heart": [
+      "woody accord",
+      "powdery accord"
+     ],
+     "base": [
+      "fresh accord",
+      "fresh spicy accord"
+     ]
+    },
+    "families": [
+     "Woody",
+     "Musky",
+     "Aromatic"
+    ],
+    "seasons": [
+     "fall",
+     "winter"
+    ],
+    "similar_to": [
+     "Jean Paul Gaultier Le Male Le Parfum",
+     "Emporio Armani Stronger With You Intensely",
+     "Parfums de Marly Percival"
+    ],
+    "inspired_by": null
+   },
+   "collection": {
+    "status": "owned",
+    "signature": false,
+    "is_new": true,
+    "randy_rating": null,
+    "public_rating": null,
+    "overall_rating": null,
+    "max_rating": 21,
+    "normalized_rating": null,
+    "comment": ""
+   },
+   "reference_link": "https://vresianausa.com/products/bass",
+   "commerce": {
+    "sellable": false,
+    "variants": []
+   }
+  },
+  {
+   "id": "vresiana-opera-harp",
+   "slug": "vresiana-opera-harp",
+   "url": "/fragrances/vresiana-opera-harp/",
+   "brand": "Vresiana",
+   "house": "Vresiana",
+   "name": "Opera Harp Eau de Parfum",
+   "concentration": "Eau de Parfum",
+   "images": {
+    "bottle": "/assets/bottles/vresiana-opera-harp.webp",
+    "card": "/assets/cards/vresiana-opera-harp.webp"
+   },
+   "attributes": {
+    "type": "dupe or inspired by",
+    "grade": "Gamma",
+    "year": null,
+    "perfumer": null,
+    "notes": {
+     "top": [
+      "sea notes",
+      "grapefruit",
+      "mandarin"
+     ],
+     "heart": [
+      "bay leaf",
+      "jasmine"
+     ],
+     "base": [
+      "ambergris",
+      "guaiac wood",
+      "oak moss",
+      "patchouli"
+     ]
+    },
+    "families": [
+     "Woody",
+     "Citrus",
+     "Amber"
+    ],
+    "seasons": [
+     "spring",
+     "summer"
+    ],
+    "similar_to": [
+     "Fresh marine-citrus-woody lane: Acqua di Giò Profondo and Bleu de Chanel-style citrus woods"
+    ],
+    "inspired_by": null
+   },
+   "collection": {
+    "status": "owned",
+    "signature": false,
+    "is_new": true,
+    "randy_rating": null,
+    "public_rating": null,
+    "overall_rating": null,
+    "max_rating": 21,
+    "normalized_rating": null,
+    "comment": ""
+   },
+   "reference_link": "https://vresianausa.com/products/harp",
    "commerce": {
     "sellable": false,
     "variants": []
