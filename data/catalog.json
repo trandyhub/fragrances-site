@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "site": "fragrances.taraga.net",
- "count": 145,
+ "count": 147,
  "products": [
   {
    "id": "chanel-bleu-de-chanel-parfum",
@@ -802,9 +802,9 @@
     "inspired_by": null
    },
    "collection": {
-    "status": "prospective",
+    "status": "owned",
     "signature": false,
-    "is_new": false,
+    "is_new": true,
     "randy_rating": 9.75,
     "public_rating": 9,
     "overall_rating": 26.325,
@@ -4116,9 +4116,9 @@
     "inspired_by": null
    },
    "collection": {
-    "status": "prospective",
+    "status": "owned",
     "signature": false,
-    "is_new": false,
+    "is_new": true,
     "randy_rating": null,
     "public_rating": 7,
     "overall_rating": null,
@@ -8513,9 +8513,9 @@
     "inspired_by": "Ex Nihilo Blue Talisman"
    },
    "collection": {
-    "status": "prospective",
+    "status": "owned",
     "signature": false,
-    "is_new": false,
+    "is_new": true,
     "randy_rating": null,
     "public_rating": 8,
     "overall_rating": null,
@@ -8992,9 +8992,9 @@
     "inspired_by": "Louis Vuitton Afternoon Swim"
    },
    "collection": {
-    "status": "prospective",
+    "status": "owned",
     "signature": false,
-    "is_new": false,
+    "is_new": true,
     "randy_rating": null,
     "public_rating": 8,
     "overall_rating": null,
@@ -9715,6 +9715,138 @@
     "comment": ""
    },
    "reference_link": "https://vresianausa.com/products/harp",
+   "commerce": {
+    "sellable": false,
+    "variants": []
+   }
+  },
+  {
+   "id": "rasasi-hawas-private-terra",
+   "slug": "rasasi-hawas-private-terra",
+   "url": "/fragrances/rasasi-hawas-private-terra/",
+   "brand": "Rasasi",
+   "house": "Rasasi",
+   "name": "Hawas Private Terra Extrait de Parfum",
+   "concentration": "Extrait de Parfum",
+   "images": {
+    "bottle": "/assets/bottles/rasasi-hawas-private-terra.webp",
+    "card": null
+   },
+   "attributes": {
+    "type": "dupe or inspired by",
+    "grade": "Gamma",
+    "year": 2026,
+    "perfumer": "Cristiano Canali",
+    "notes": {
+     "top": [
+      "saffron",
+      "cardamom",
+      "jasmine"
+     ],
+     "heart": [
+      "iris",
+      "cedarwood",
+      "driftwood"
+     ],
+     "base": [
+      "cypriol",
+      "oakmoss",
+      "Orcanox"
+     ]
+    },
+    "families": [
+     "Woody",
+     "Floral",
+     "Spicy"
+    ],
+    "seasons": [
+     "fall",
+     "winter"
+    ],
+    "similar_to": [
+     "Marc-Antoine Barrois Ganymede",
+     "Matière Première Crystal Saffron",
+     "Essential Parfums Bois Impérial",
+     "Rasasi Hawas for Him / Hawas Ice"
+    ],
+    "inspired_by": "Community comparison only: Marc-Antoine Barrois Ganymede, Matière Première Crystal Saffron"
+   },
+   "collection": {
+    "status": "owned",
+    "signature": false,
+    "is_new": true,
+    "randy_rating": null,
+    "public_rating": 8,
+    "overall_rating": null,
+    "max_rating": 21,
+    "normalized_rating": null,
+    "comment": ""
+   },
+   "reference_link": "https://www.fragrantica.com/perfume/Rasasi/Hawas-Private-Terra-139999.html",
+   "commerce": {
+    "sellable": false,
+    "variants": []
+   }
+  },
+  {
+   "id": "rayhaan-cedrus-blanc",
+   "slug": "rayhaan-cedrus-blanc",
+   "url": "/fragrances/rayhaan-cedrus-blanc/",
+   "brand": "Rayhaan",
+   "house": "Rayhaan",
+   "name": "Cedrus Blanc Eau de Parfum",
+   "concentration": "Eau de Parfum",
+   "images": {
+    "bottle": "/assets/bottles/rayhaan-cedrus-blanc.webp",
+    "card": null
+   },
+   "attributes": {
+    "type": "dupe or inspired by",
+    "grade": "Gamma",
+    "year": 2026,
+    "perfumer": null,
+    "notes": {
+     "top": [
+      "aldehydes",
+      "bergamot"
+     ],
+     "heart": [
+      "orange blossom"
+     ],
+     "base": [
+      "white musk",
+      "vanilla",
+      "cedarwood"
+     ]
+    },
+    "families": [
+     "Musky",
+     "Sweet",
+     "Floral"
+    ],
+    "seasons": [
+     "spring",
+     "fall"
+    ],
+    "similar_to": [
+     "Carolina Herrera Cedar Chic",
+     "Byredo Bal d'Afrique Absolu",
+     "Initio Musk Therapy"
+    ],
+    "inspired_by": "Carolina Herrera Cedar Chic"
+   },
+   "collection": {
+    "status": "owned",
+    "signature": false,
+    "is_new": true,
+    "randy_rating": null,
+    "public_rating": 8,
+    "overall_rating": null,
+    "max_rating": 21,
+    "normalized_rating": null,
+    "comment": ""
+   },
+   "reference_link": "https://www.fragrantica.com/perfume/Rayhaan/Cedrus-Blanc-138575.html",
    "commerce": {
     "sellable": false,
     "variants": []
