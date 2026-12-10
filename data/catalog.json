@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-09",
  "site": "fragrances.taraga.net",
- "count": 147,
+ "count": 150,
  "products": [
   {
    "id": "chanel-bleu-de-chanel-parfum",
@@ -6696,7 +6696,7 @@
     "overall_rating": null,
     "max_rating": 21,
     "normalized_rating": null,
-    "comment": "Night Time rotation: soft enough to sleep in"
+    "comment": "Night Time rotation: soft enough to sleep in."
    },
    "reference_link": "https://jomilanoparis.com/products/levante-exclusive-3-4-oz-eau-de-parfum-spray",
    "commerce": {
@@ -9847,6 +9847,206 @@
     "comment": ""
    },
    "reference_link": "https://www.fragrantica.com/perfume/Rayhaan/Cedrus-Blanc-138575.html",
+   "commerce": {
+    "sellable": false,
+    "variants": []
+   }
+  },
+  {
+   "id": "atralia-eden-chic",
+   "slug": "atralia-eden-chic",
+   "url": "/fragrances/atralia-eden-chic/",
+   "brand": "Atralia",
+   "house": "Atralia",
+   "name": "Eden Chic Eau de Parfum",
+   "concentration": "Eau de Parfum",
+   "images": {
+    "bottle": "/assets/bottles/atralia-eden-chic.webp",
+    "card": null
+   },
+   "attributes": {
+    "type": "dupe or inspired by",
+    "grade": "Gamma",
+    "year": 2026,
+    "perfumer": null,
+    "notes": {
+     "top": [
+      "bergamot",
+      "aldehydes"
+     ],
+     "heart": [
+      "orange blossom",
+      "lily of the valley"
+     ],
+     "base": [
+      "white musk",
+      "cedarwood"
+     ]
+    },
+    "families": [
+     "Musky",
+     "Floral",
+     "Woody"
+    ],
+    "seasons": [
+     "spring",
+     "fall"
+    ],
+    "similar_to": [
+     "Carolina Herrera Cedar Chic",
+     "Rayhaan Cedrus Blanc",
+     "Narciso Rodriguez Pure Musc Blanc"
+    ],
+    "inspired_by": "Carolina Herrera Cedar Chic"
+   },
+   "collection": {
+    "status": "prospective",
+    "signature": false,
+    "is_new": false,
+    "randy_rating": null,
+    "public_rating": 9,
+    "overall_rating": null,
+    "max_rating": 21,
+    "normalized_rating": null,
+    "comment": ""
+   },
+   "reference_link": "https://www.fragrantica.com/perfume/Atralia/Eden-Chic-145285.html",
+   "commerce": {
+    "sellable": false,
+    "variants": []
+   }
+  },
+  {
+   "id": "swiss-arabian-essence-of-casablanca",
+   "slug": "swiss-arabian-essence-of-casablanca",
+   "url": "/fragrances/swiss-arabian-essence-of-casablanca/",
+   "brand": "Swiss Arabian",
+   "house": "Swiss Arabian",
+   "name": "Essence of Casablanca Extrait de Parfum",
+   "concentration": "Extrait de Parfum",
+   "images": {
+    "bottle": "/assets/bottles/swiss-arabian-essence-of-casablanca.webp",
+    "card": null
+   },
+   "attributes": {
+    "type": "dupe or inspired by",
+    "grade": "Gamma",
+    "year": 2023,
+    "perfumer": "Isabel Gil Trujillo",
+    "notes": {
+     "top": [
+      "apple",
+      "grapes"
+     ],
+     "heart": [
+      "patchouli",
+      "orris"
+     ],
+     "base": [
+      "amber",
+      "balsam",
+      "musk",
+      "vanilla"
+     ]
+    },
+    "families": [
+     "Amber",
+     "Woody",
+     "Musky"
+    ],
+    "seasons": [
+     "fall",
+     "winter"
+    ],
+    "similar_to": [
+     "Swiss Arabian Casablanca Eau de Parfum",
+     "Lattafa Qasamat Ebhar / Swiss Arabian Capri / Core Memory",
+     "Lattafa Khamrah-style sweet gourmand flankers"
+    ],
+    "inspired_by": "House rework: Swiss Arabian Casablanca EDP"
+   },
+   "collection": {
+    "status": "prospective",
+    "signature": false,
+    "is_new": false,
+    "randy_rating": null,
+    "public_rating": 9,
+    "overall_rating": null,
+    "max_rating": 21,
+    "normalized_rating": null,
+    "comment": ""
+   },
+   "reference_link": "https://www.fragrantica.com/perfume/Swiss-Arabian/ESSENCE-OF-CASABLANCA-85514.html",
+   "commerce": {
+    "sellable": false,
+    "variants": []
+   }
+  },
+  {
+   "id": "anfar-london-intense-sport",
+   "slug": "anfar-london-intense-sport",
+   "url": "/fragrances/anfar-london-intense-sport/",
+   "brand": "Anfar London",
+   "house": "Anfar London",
+   "name": "Intense Sport Extrait de Parfum",
+   "concentration": "Extrait de Parfum",
+   "images": {
+    "bottle": "/assets/bottles/anfar-london-intense-sport.webp",
+    "card": null
+   },
+   "attributes": {
+    "type": "dupe or inspired by",
+    "grade": "Gamma",
+    "year": 2024,
+    "perfumer": "Abdullah Anfar",
+    "notes": {
+     "top": [
+      "pineapple",
+      "bergamot",
+      "blackcurrant",
+      "apple"
+     ],
+     "heart": [
+      "patchouli",
+      "birch",
+      "rose",
+      "Moroccan jasmine"
+     ],
+     "base": [
+      "oakmoss",
+      "vanilla",
+      "ambergris",
+      "musk"
+     ]
+    },
+    "families": [
+     "Woody",
+     "Fruity",
+     "Floral"
+    ],
+    "seasons": [
+     "spring",
+     "summer",
+     "fall"
+    ],
+    "similar_to": [
+     "Creed Aventus",
+     "Armaf Club de Nuit Intense Man Extrait de Parfum"
+    ],
+    "inspired_by": "Creed Aventus"
+   },
+   "collection": {
+    "status": "prospective",
+    "signature": false,
+    "is_new": false,
+    "randy_rating": null,
+    "public_rating": 9,
+    "overall_rating": null,
+    "max_rating": 21,
+    "normalized_rating": null,
+    "comment": ""
+   },
+   "reference_link": "https://www.fragrantica.com/perfume/Anfar-London/Intense-Sport-106501.html",
    "commerce": {
     "sellable": false,
     "variants": []
