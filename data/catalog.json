@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "site": "fragrances.taraga.net",
  "count": 150,
  "products": [
@@ -59,7 +59,7 @@
    "collection": {
     "status": "owned",
     "signature": false,
-    "is_new": true,
+    "is_new": false,
     "randy_rating": 9.5,
     "public_rating": 9,
     "overall_rating": 23.15,
@@ -1697,7 +1697,7 @@
    "collection": {
     "status": "owned",
     "signature": false,
-    "is_new": true,
+    "is_new": false,
     "randy_rating": 8.25,
     "public_rating": 8,
     "overall_rating": 20.325,
@@ -9161,7 +9161,7 @@
    "concentration": "Eau de Parfum",
    "images": {
     "bottle": "/assets/bottles/armaf-club-de-nuit-imperiale.webp",
-    "card": null
+    "card": "/assets/cards/armaf-club-de-nuit-imperiale.webp"
    },
    "attributes": {
     "type": "dupe or inspired by",
@@ -9230,7 +9230,7 @@
    "concentration": "",
    "images": {
     "bottle": null,
-    "card": null
+    "card": "/assets/cards/true-sun-surfing.webp"
    },
    "attributes": {
     "type": "dupe or inspired by",
@@ -9277,7 +9277,7 @@
    "concentration": "Parfum",
    "images": {
     "bottle": "/assets/bottles/ralph-lauren-ralphs-club-parfum.webp",
-    "card": null
+    "card": "/assets/cards/ralph-lauren-ralphs-club-parfum.webp"
    },
    "attributes": {
     "type": "designer",
@@ -9345,7 +9345,7 @@
    "concentration": "Eau de Toilette",
    "images": {
     "bottle": "/assets/bottles/maison-francis-kurkdjian-amyris-homme-edt.webp",
-    "card": null
+    "card": "/assets/cards/maison-francis-kurkdjian-amyris-homme-edt.webp"
    },
    "attributes": {
     "type": "niche",
@@ -9410,7 +9410,7 @@
    "concentration": "Extrait de Parfum",
    "images": {
     "bottle": "/assets/bottles/le-sablier-pharaon.webp",
-    "card": null
+    "card": "/assets/cards/le-sablier-pharaon.webp"
    },
    "attributes": {
     "type": "niche",
@@ -9480,7 +9480,7 @@
    "concentration": "",
    "images": {
     "bottle": null,
-    "card": null
+    "card": "/assets/cards/tru-fragrance-1956-black.webp"
    },
    "attributes": {
     "type": "dupe or inspired by",
@@ -9730,7 +9730,7 @@
    "concentration": "Extrait de Parfum",
    "images": {
     "bottle": "/assets/bottles/rasasi-hawas-private-terra.webp",
-    "card": null
+    "card": "/assets/cards/rasasi-hawas-private-terra.webp"
    },
    "attributes": {
     "type": "dupe or inspired by",
@@ -9798,7 +9798,7 @@
    "concentration": "Eau de Parfum",
    "images": {
     "bottle": "/assets/bottles/rayhaan-cedrus-blanc.webp",
-    "card": null
+    "card": "/assets/cards/rayhaan-cedrus-blanc.webp"
    },
    "attributes": {
     "type": "dupe or inspired by",
@@ -9862,7 +9862,7 @@
    "concentration": "Eau de Parfum",
    "images": {
     "bottle": "/assets/bottles/atralia-eden-chic.webp",
-    "card": null
+    "card": "/assets/cards/atralia-eden-chic.webp"
    },
    "attributes": {
     "type": "dupe or inspired by",
@@ -9926,7 +9926,7 @@
    "concentration": "Extrait de Parfum",
    "images": {
     "bottle": "/assets/bottles/swiss-arabian-essence-of-casablanca.webp",
-    "card": null
+    "card": "/assets/cards/swiss-arabian-essence-of-casablanca.webp"
    },
    "attributes": {
     "type": "dupe or inspired by",
@@ -9992,7 +9992,7 @@
    "concentration": "Extrait de Parfum",
    "images": {
     "bottle": "/assets/bottles/anfar-london-intense-sport.webp",
-    "card": null
+    "card": "/assets/cards/anfar-london-intense-sport.webp"
    },
    "attributes": {
     "type": "dupe or inspired by",
