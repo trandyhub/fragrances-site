@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "site": "fragrances.taraga.net",
- "count": 150,
+ "count": 151,
  "products": [
   {
    "id": "chanel-bleu-de-chanel-parfum",
@@ -10047,6 +10047,78 @@
     "comment": ""
    },
    "reference_link": "https://www.fragrantica.com/perfume/Anfar-London/Intense-Sport-106501.html",
+   "commerce": {
+    "sellable": false,
+    "variants": []
+   }
+  },
+  {
+   "id": "korbaj-parfums-musky-signature",
+   "slug": "korbaj-parfums-musky-signature",
+   "url": "/fragrances/korbaj-parfums-musky-signature/",
+   "brand": "Korbaj Parfums",
+   "house": "Korbaj Parfums",
+   "name": "Musky Signature Extrait de Parfum",
+   "concentration": "Extrait de Parfum",
+   "images": {
+    "bottle": null,
+    "card": null
+   },
+   "attributes": {
+    "type": "niche",
+    "grade": "Alpha",
+    "year": 2024,
+    "perfumer": null,
+    "notes": {
+     "top": [
+      "Sicilian lemon",
+      "bergamot",
+      "black currant",
+      "spicy notes"
+     ],
+     "heart": [
+      "fruity notes",
+      "patchouli leaf",
+      "water jasmine"
+     ],
+     "base": [
+      "cedar",
+      "leather",
+      "sandalwood",
+      "vanilla",
+      "white musk",
+      "moss"
+     ]
+    },
+    "families": [
+     "Woody",
+     "Citrus",
+     "Leather"
+    ],
+    "seasons": [
+     "spring",
+     "fall"
+    ],
+    "similar_to": [
+     "Mancera Cedrat Boise",
+     "Montale Oudmazing",
+     "Mancera Black to Black",
+     "Citrus-chypre musk with leather and patchouli"
+    ],
+    "inspired_by": "No inspiration named by Korbaj or reviewers for Musky Signature; closest note match is Mancera Cedrat Boise"
+   },
+   "collection": {
+    "status": "owned",
+    "signature": false,
+    "is_new": true,
+    "randy_rating": null,
+    "public_rating": 9,
+    "overall_rating": null,
+    "max_rating": 28,
+    "normalized_rating": null,
+    "comment": ""
+   },
+   "reference_link": "https://www.fragrantica.com/perfume/Korbaj/Musky-Signature-128020.html",
    "commerce": {
     "sellable": false,
     "variants": []
