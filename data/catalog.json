@@ -273,14 +273,14 @@
    },
    "collection": {
     "status": "owned",
-    "signature": true,
+    "signature": false,
     "is_new": false,
     "randy_rating": 9.5,
     "public_rating": 8,
     "overall_rating": 24.65,
     "max_rating": 28,
     "normalized_rating": 0.88,
-    "comment": "A signature scent with a near-perfect rating. Not quite the everyday wearability of Roja Elysium Pour Homme Parfum, which is soft enough to wear everywhere."
+    "comment": "A near-perfect rating. Not quite the everyday wearability of Roja Elysium Pour Homme Parfum, which is soft enough to wear everywhere."
    },
    "reference_link": "https://www.fragrantica.com/perfume/Creed/Wild-Vetiver-125485.html",
    "commerce": {
@@ -803,7 +803,7 @@
    },
    "collection": {
     "status": "owned",
-    "signature": false,
+    "signature": true,
     "is_new": true,
     "randy_rating": 9.75,
     "public_rating": 9,
