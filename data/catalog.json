@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "site": "fragrances.taraga.net",
  "count": 151,
  "products": [
@@ -3276,7 +3276,7 @@
    "collection": {
     "status": "owned",
     "signature": false,
-    "is_new": true,
+    "is_new": false,
     "randy_rating": 8.75,
     "public_rating": 8,
     "overall_rating": 17.625,
